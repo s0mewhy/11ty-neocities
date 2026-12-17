@@ -4,6 +4,7 @@
     --accent-color: #656BA0; /* #c60c29; */
     --accent-color2: #2A7B9B;;/* #a11227; */
     --text-color: #afb3b6;
+    --textarea-color: #2e2b2b;
     --console-hover: #afb3b6;
     --orange: #d8601a;
     --somewhy: #A05BA6;
@@ -13,6 +14,7 @@
     /* Uncomment the line below to turn on red borders, helpful for debugging! */
     /* --debug-border: #ff0000; */
     --bg-img: url("/img/art/dancer-banner1.jpg");
+    --font-mono: monospace;
 }
 
 .icons {
@@ -104,6 +106,9 @@ a.patreon {
 */
 a.twocupsofsugar {
     color: #ff8fba;
+}
+a.penthaus {
+    color: #96c3c9;
 }
 
 a:hover {
@@ -336,6 +341,20 @@ ul.no-bullets {
     padding: 0;
     text-align: justify;
     width: 200px;
+}
+
+.code-snippet {
+      width: 80%;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      line-height: 1.5;
+      color: var(--text-color);
+      background: var(--textarea-color);
+      border: 1px solid var(--text-color);
+      padding: 5px 10px;
+      resize: none;
+      overflow-x: auto;
+      white-space: pre;
 }
 
 /* gallery code */
